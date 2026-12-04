@@ -54,7 +54,7 @@ export default function Home() {
       <h2>Contact</h2>
       <p>
         <a href="mailto:r2founds@gmail.com">Email</a> ·{" "}
-        <a href="https://www.linkedin.com/in/robertfounds" rel="noopener noreferrer">LinkedIn</a> ·{" "}
+        <a href="https://www.linkedin.com/in/rfounds" rel="noopener noreferrer">LinkedIn</a> ·{" "}
         <a href="https://github.com/rfounds" rel="noopener noreferrer">GitHub</a> ·{" "}
         <a href="/RobertFounds_Resume.pdf">Resume</a>
       </p>
